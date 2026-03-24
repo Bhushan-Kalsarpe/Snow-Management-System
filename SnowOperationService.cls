@@ -22,7 +22,7 @@ public with sharing class SnowOperationService {
             
             System.debug('Condition: ' + condition);
             
-            if (condition.contains('clear')) {
+            if (condition.contains('Snow')) {
                 snowFound = true;
             }
             
